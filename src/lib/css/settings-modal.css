@@ -429,3 +429,14 @@
 .save-preset-btn:active {
   transform: scale(0.98);
 }
+
+/* Standalone PWA Notch & Safe Area Support */
+@media (display-mode: standalone) {
+  .panel-header {
+    padding-top: calc(3rem + env(safe-area-inset-top, 0px)) !important;
+  }
+  .settings-drawer {
+    height: 100vh !important;
+    height: 100svh !important;
+  }
+}
