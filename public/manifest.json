@@ -1,0 +1,18 @@
+{
+  "name": "FitTime Workout Timer",
+  "short_name": "FitTime",
+  "description": "Application de timing haut de gamme pour l'entraînement : Tabata, HIIT, EMOM, AMRAP et Chronomètre.",
+  "start_url": "/fittime/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#121214",
+  "theme_color": "#ff4757",
+  "icons": [
+    {
+      "src": "/fittime/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
